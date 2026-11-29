@@ -3,577 +3,275 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Boris · The AI employee for personal injury firms</title>
-<meta name="description" content="Boris is the AI employee for personal injury firms. One AI employee across your whole firm: intake, case management, paralegal work, marketing, your ads and the phones. Book a demo.">
-<meta name="theme-color" content="#ffffff">
+<title>Boris by Social Elite · You don&#x27;t need another AI app. You need a hire.</title>
+<meta name="description" content="Boris is a personal AI employee for your business and your life. We build him around you, on a computer you own, and we keep him working. Book a call.">
+<meta name="theme-color" content="#f2f2f7">
 <meta name="color-scheme" content="light">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Boris · The AI employee for personal injury firms">
-<meta property="og:description" content="He answers every call, works every lead and chases every record. He just does it, and asks first when it matters.">
+<meta property="og:title" content="You don&#x27;t need another AI app. You need a hire.">
+<meta property="og:description" content="Boris is a personal AI employee for your business and your life. We build him around you, on a computer you own, and we keep him working. Book a call.">
 <meta property="og:image" content="https://hireboris.com/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="styles.css">
-<script src="config.js" defer></script>
-<script src="site.js" defer></script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/site.css">
+<script src="/cyber-config.js" defer></script>
+<script src="/site.js" defer></script>
 </head>
 <body>
-<!--ICONS--><!-- Icons: Lucide (https://lucide.dev), ISC License, Copyright (c) Lucide Icons and Contributors --><svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-phone" viewBox="0 0 24 24"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></symbol><symbol id="i-phone-incoming" viewBox="0 0 24 24"><path d="M16 2v6h6"/><path d="m22 2-6 6"/><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></symbol><symbol id="i-phone-outgoing" viewBox="0 0 24 24"><path d="m16 8 6-6"/><path d="M22 8V2h-6"/><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></symbol><symbol id="i-clipboard-list" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></symbol><symbol id="i-folder-open" viewBox="0 0 24 24"><path d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"/></symbol><symbol id="i-megaphone" viewBox="0 0 24 24"><path d="M11 6a13 13 0 0 0 8.4-2.8A1 1 0 0 1 21 4v12a1 1 0 0 1-1.6.8A13 13 0 0 0 11 14H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/><path d="M6 14a12 12 0 0 0 2.4 7.2 2 2 0 0 0 3.2-2.4A8 8 0 0 1 10 14"/><path d="M8 6v8"/></symbol><symbol id="i-file-text" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24"><path d="M8 2v3"/><path d="M16 2v3"/><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/></symbol><symbol id="i-calendar-check" viewBox="0 0 24 24"><path d="M8 2v3"/><path d="M16 2v3"/><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="m9 15 2 2 4-4"/></symbol><symbol id="i-mail" viewBox="0 0 24 24"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></symbol><symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="i-pencil" viewBox="0 0 24 24"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/><path d="m15 5 4 4"/></symbol><symbol id="i-zap" viewBox="0 0 24 24"><path d="M15.914 4a1.5 1.5 0 00-2.474-1.561l-9 9A1.5 1.5 0 005.5 14h4.002a.5.5 0 01.471.666L8.086 20a1.5 1.5 0 002.475 1.56l9-9A1.5 1.5 0 0018.5 10h-3.997a.5.5 0 01-.472-.667z"/></symbol><symbol id="i-list-checks" viewBox="0 0 24 24"><path d="M13 5h8"/><path d="M13 12h8"/><path d="M13 19h8"/><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/></symbol><symbol id="i-shield-check" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol><symbol id="i-circle-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></symbol><symbol id="i-languages" viewBox="0 0 24 24"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol><symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18"/><path d="m19 8 3 8a5 5 0 0 1-6 0zV7"/><path d="M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1"/><path d="m5 8 3 8a5 5 0 0 1-6 0zV7"/><path d="M7 21h10"/></symbol><symbol id="i-send" viewBox="0 0 24 24"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></symbol><symbol id="i-user-check" viewBox="0 0 24 24"><path d="m16 11 2 2 4-4"/><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></symbol><symbol id="i-hourglass" viewBox="0 0 24 24"><path d="M5 22h14"/><path d="M5 2h14"/><path d="M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22"/><path d="M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2"/></symbol><symbol id="i-inbox" viewBox="0 0 24 24"><polyline points="22 12 16 12 14 15 10 15 8 12 2 12"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></symbol><symbol id="i-lock" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol><symbol id="i-hand-coins" viewBox="0 0 24 24"><path d="M11 15h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 17"/><path d="m7 21 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9"/><path d="m2 16 6 6"/><circle cx="16" cy="9" r="2.9"/><circle cx="6" cy="5" r="3"/></symbol><symbol id="i-chart-column" viewBox="0 0 24 24"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></symbol><symbol id="i-message-square" viewBox="0 0 24 24"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/></symbol><symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol><symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol><symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path d="M16 3.128a4 4 0 0 1 0 7.744"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/></symbol><symbol id="i-timer" viewBox="0 0 24 24"><line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/></symbol><symbol id="i-bell" viewBox="0 0 24 24"><path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"/></symbol><symbol id="i-brain" viewBox="0 0 24 24"><path d="M12 18V5"/><path d="M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4"/><path d="M17.598 6.5A3 3 0 1 0 12 5a3 3 0 1 0-5.598 1.5"/><path d="M17.997 5.125a4 4 0 0 1 2.526 5.77"/><path d="M18 18a4 4 0 0 0 2-7.464"/><path d="M19.967 17.483A4 4 0 1 1 12 18a4 4 0 1 1-7.967-.517"/><path d="M6 18a4 4 0 0 1-2-7.464"/><path d="M6.003 5.125a4 4 0 0 0-2.526 5.77"/></symbol><symbol id="i-pause" viewBox="0 0 24 24"><rect x="14" y="3" width="5" height="18" rx="1"/><rect x="5" y="3" width="5" height="18" rx="1"/></symbol><symbol id="i-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></symbol><symbol id="i-external-link" viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h3"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol><symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol><symbol id="i-rotate" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></symbol></svg><!--/ICONS-->
-<a class="skip" href="#main">Skip to content</a>
-
+<a class="dealbar" href="#deal" data-cyber hidden><b><span data-cy="name">Cyber Monday</span>: Boris Personal setup <span data-cy="setup">$497</span>, not <span data-cy="regular">$2,497</span>.</b> <span><span data-cy="left">20</span> of <span data-cy="total">20</span> spots left · <i data-cy-clock>ends Monday 11:59 PM CT</i></span></a><a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="wrap top__in">
-    <a class="brand" href="#top" aria-label="Boris, back to top">
-      <span class="bm bm--idle" style="--s:32px" aria-hidden="true"><svg viewBox="0 0 48 48" width="32" height="32"><circle class="bm__orb" cx="24" cy="24" r="24"/><g class="bm__b"><path d="M74 0H294A146 146 0 0 1 440 146V198A146 146 0 0 1 294 344H0V74A74 74 0 0 1 74 0ZM0 228H316A160 160 0 0 1 476 388V412A160 160 0 0 1 316 572H74A74 74 0 0 1 0 498V228ZM116 116V228H294A30 30 0 0 0 324 198V146A30 30 0 0 0 294 116ZM116 344V456H316A44 44 0 0 0 360 412V388A44 44 0 0 0 316 344ZM116 228L116 344L278.08 344L118 228ZM116 228L116 344L278.08 344L118 228Z" transform="translate(14.31 12) scale(0.04196)"/></g></svg></span>
-      <span class="brand__name">Boris</span>
-    </a>
-    <nav class="top__nav" aria-label="Sections">
-      <a href="#jobs">Jobs</a>
-      <a href="#chat">Chat</a>
-      <a href="#brain">Firm Brain</a>
-      <a href="#calls">Calls</a>
-      <a href="#trust">Guardrails</a>
-      <a href="#faq">FAQ</a>
-    </nav>
-    <a class="top__signin" href="https://app.hireboris.com">Sign in</a>
-    <a class="btn btn--primary btn--sm top__cta" href="#try" data-cta="try">Book a demo</a>
+    <a class="brand" href="#top"><img src="/img/boris/mark.png" width="32" height="32" alt=""><span>Boris <small>by Social Elite</small></span></a>
+    <nav class="top__nav" aria-label="Sections"><a href="#work">Watch him work</a><a href="#different">Why he's different</a><a href="#offer">Pricing</a></nav>
+    <a class="btn btn--sm" href="https://api.leadconnectorhq.com/widget/booking/ys5VGNHlqc0LOathxxMi" target="_blank" rel="noopener" data-book data-cyber-off>Book a call</a><a class="btn btn--sm" href="#deal" data-cyber hidden><span>Claim, <span data-cy="setup">$497</span></span></a>
   </div>
 </header>
-
 <main id="main">
 
-<!-- 1 · hero: the dream outcome + one next step -->
+<!-- 1. hero: the big idea -->
 <section class="hero" id="top">
   <div class="wrap hero__in">
-    <div class="hero__copy">
-      <p class="eyebrow">The AI employee for personal injury firms</p>
-      <h1>Boris doesn't take messages. He does the work.</h1>
-      <p class="lede">One AI employee across your whole firm. He signs up the good cases, chases every record, drafts for your attorneys, runs your ads and remembers everything, inside the rules your firm sets. Anything that matters, he asks you first.</p>
-      <div class="cta-row">
-        <a class="btn btn--primary" href="#try" data-cta="try">Book a demo</a>
-      </div>
-      <p class="hero__note">20 minutes. The real Boris app on a sample PI firm.</p>
-    </div>
-
-    <div class="live" aria-label="What Boris is doing right now (sample firm)">
-      <div class="live__head">
-        <span class="bm bm--idle live__mark" id="liveMark" style="--s:64px" role="img" aria-label="Boris"><svg viewBox="0 0 48 48" width="64" height="64" aria-hidden="true"><circle class="bm__orb" cx="24" cy="24" r="24"/><g class="bm__b"><path d="M74 0H294A146 146 0 0 1 440 146V198A146 146 0 0 1 294 344H0V74A74 74 0 0 1 74 0ZM0 228H316A160 160 0 0 1 476 388V412A160 160 0 0 1 316 572H74A74 74 0 0 1 0 498V228ZM116 116V228H294A30 30 0 0 0 324 198V146A30 30 0 0 0 294 116ZM116 344V456H316A44 44 0 0 0 360 412V388A44 44 0 0 0 316 344ZM116 228L116 344L278.08 344L118 228ZM116 228L116 344L278.08 344L118 228Z" transform="translate(14.31 12) scale(0.04196)"/></g><path class="bm__check" d="M15.5 24.5l5.6 5.6 11.4-12" fill="none" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="bm__wave" aria-hidden="true"><i style="height:16%"></i><i style="height:30%;animation-delay:110ms"></i><i style="height:38%;animation-delay:220ms"></i><i style="height:25%;animation-delay:330ms"></i><i style="height:14%;animation-delay:440ms"></i></span><span class="bm__sweep" aria-hidden="true"></span><span class="bm__pulse" aria-hidden="true"></span></span>
-        <div class="live__text">
-          <p class="live__name">Boris <span class="live__job" id="liveJob">Paralegal</span></p>
-          <p class="live__line" id="liveLine"><i class="live__dot" aria-hidden="true"></i><span id="liveText">Drafting a demand for Marcus B. from 214 pages of records…</span></p>
-        </div>
-      </div>
-      <p class="live__label">Just done</p>
-      <ol class="live__done" id="liveDone">
-        <li><svg class="i i--ok" aria-hidden="true"><use href="#i-circle-check"/></svg><span>Ads Manager · moved $400 a week to the ads that sign</span><time>9:12</time></li>
-        <li><svg class="i i--ok" aria-hidden="true"><use href="#i-circle-check"/></svg><span>Case Manager · ER records in for Maria G. · filed</span><time>9:04</time></li>
-        <li><svg class="i i--ok" aria-hidden="true"><use href="#i-circle-check"/></svg><span>Intake · Dana P. signed the retainer</span><time>8:51</time></li>
-      </ol>
-      <p class="live__foot">Sample firm. Nobody real was called.</p>
-    </div>
+    <button class="boris" type="button" aria-label="Boris. Tap to say hi." data-boris><img src="/img/boris/poster.png" width="320" height="320" alt=""><video muted playsinline loop preload="auto" aria-hidden="true" data-idle></video><video muted playsinline preload="auto" aria-hidden="true" data-done></video><span class="sparks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span></button>
+    <h1>You don't need another AI app. <span class="nb">You need a hire.</span></h1>
+    <p class="lede">Boris is a personal AI employee for your business and your life. We build him around you, on a computer you own, and we keep him working.</p>
+    <div class="hero__cta" data-hero-cta data-cyber-off><a class="btn" href="https://api.leadconnectorhq.com/widget/booking/ys5VGNHlqc0LOathxxMi" target="_blank" rel="noopener" data-book>Book a call</a><a class="link" href="#work">Watch him work</a></div>
+    <div class="hero__cta" data-hero-cta data-cyber hidden><a class="btn" href="#deal"><span>Claim a <span data-cy="name">Cyber Monday</span> spot, <span data-cy="setup">$497</span></span></a><a class="link" href="https://api.leadconnectorhq.com/widget/booking/ys5VGNHlqc0LOathxxMi" target="_blank" rel="noopener" data-book>or book a call</a></div>
+    <p class="proof"><img src="/img/se-mark.png" width="20" height="20" alt="">The same Boris that runs Social Elite every day.</p>
   </div>
 </section>
 
-<!-- 1b · the day-at-a-firm video (real demo app; captions burned in; muted loop, tap = from the top) -->
-<section class="vidsec" id="video" aria-labelledby="video-h">
+<!-- 2. the problem: the DIY AI treadmill -->
+<section class="sec" id="problem">
   <div class="wrap">
-    <h2 class="vidsec__h" id="video-h">Watch Boris work a day at a firm</h2>
-    <div class="vid">
-      <video id="dayVideo" muted loop playsinline preload="none" aria-describedby="video-cap"></video>
-      <button class="vid__btn" id="dayVideoBtn" type="button"><svg class="i" aria-hidden="true"><use href="#i-rotate"/></svg><span>Watch from the start</span></button>
-    </div>
-    <p class="vidsec__cap" id="video-cap">One night and morning at a sample firm, recorded in the real Boris app: a 2:07 AM call, a signed case, a client check-in, an ad budget change he asked about first, and the morning report.</p>
-  </div>
-</section>
-
-<!-- 2 · the problem (cited numbers only, see tmp/boris-site-v2/INDUSTRY.md) -->
-<section class="stats" aria-labelledby="stats-h">
-  <div class="wrap">
-    <h2 class="stats__h" id="stats-h">Why firms lose cases</h2>
-    <ul class="stats__row">
-      <li><strong>40%</strong><span>of law firms answered a new client's call in a 2024 secret-shopper test.<sup>1</sup></span></li>
-      <li><strong>20%</strong><span>of the firms that missed the call ever called back.<sup>1</sup></span></li>
-      <li><strong>26%</strong><span>of law firms never respond to an online lead at all.<sup>2</sup></span></li>
+    <h2>AI was supposed to give you time back.</h2>
+    <ul class="lines">
+      <li>Instead you got another app. Another login. Another thing to set up.</li>
+      <li>You write the prompts. You check the work. You fix it when it stalls.</li>
+      <li>The tools keep getting smarter. You're still the one running them.</li>
     </ul>
-    <p class="stats__src"><sup>1</sup> Clio Legal Trends Report 2024, via the <a href="https://www.okbar.org/lpt_articles/answering-the-call-why-responsiveness-is-critical-for-law-firm-success/" rel="noopener">Oklahoma Bar Association</a>. All practice areas. <sup>2</sup> <a href="https://hennessey.com/press/2025-list-of-fastest-responding-personal-injury-firms/" rel="noopener">Hennessey Digital Lead Form Response Time Study, 2025</a>.</p>
+    <p class="turn">That isn't help. It's a second job.</p>
   </div>
 </section>
 
-<!-- 4 · every job, in depth -->
-<section class="sec sec--tint" id="jobs">
+<!-- 3. meet Boris: the shift and the three pillars -->
+<section class="sec" id="meet">
   <div class="wrap">
-    <p class="eyebrow">His jobs</p>
-    <h2>One Boris. Every desk your team never catches up on.</h2>
-    <p class="sub">He learns your firm once and works every job you hire him for. The routine, he just does. What matters, he asks first.</p>
+    <h2>Meet Boris. He isn't an app. <span class="nb">He's a hire.</span></h2>
+    <p class="sub">An app waits for you to run it. A hire gets on with it. Three things make Boris a hire.</p>
+    <ol class="pillars">
+      <li class="card"><span class="n">1</span><h3>He does the work.</h3><p>He signs in to your real tools: email, calendar, CRM, ads, files. He sends, books, builds and follows up. Before he sends, spends or deletes, he asks.</p></li>
+      <li class="card"><span class="n">2</span><h3>He knows you.</h3><p>He keeps a permanent memory of your business and your life: your people, your preferences, how you like things done. Tell him once. He keeps learning.</p></li>
+      <li class="card"><span class="n">3</span><h3>He's yours, and he's looked after.</h3><p>He lives on his own computer, and you own it. Our team builds him, connects your tools and keeps him running every month.</p></li>
+    </ol>
+  </div>
+</section>
 
-    <article class="jobx" id="job-receptionist">
-      <figure class="phone"><img src="img/demo-receptionist.webp" width="560" height="1212" loading="lazy" alt="Boris app, Receptionist: 31 calls today, 0 missed, 3.8 seconds to answer, 2 in Spanish, and two calls in progress"></figure>
-      <div class="jobx__copy">
-        <p class="jobx__role"><svg class="i" aria-hidden="true"><use href="#i-phone-incoming"/></svg>Receptionist</p>
-        <h3>Every call answered. Nights, weekends, lunch.</h3>
-        <ul class="ticks">
-          <li><svg class="i" aria-hidden="true"><use href="#i-circle-check"/></svg>Picks up in seconds, 24/7, in English or Spanish</li>
-          <li><svg class="i" aria-hidden="true"><use href="#i-circle-check"/></svg>Knows existing clients by their number and their case</li>
-          <li><svg class="i" aria-hidden="true"><use href="#i-circle-check"/></svg>Books consults and callbacks right on your calendar</li>
-          <li><svg class="i" aria-hidden="true"><use href="#i-circle-check"/></svg>Routes the urgent ones: warm-transfers or texts the right person</li>
-          <li><svg class="i" aria-hidden="true"><use href="#i-circle-check"/></svg>Texts the caller and your team a summary of every call</li>
-        </ul>
-        <p class="asks"><b>Asks first:</b> before sharing anything about a case with anyone who isn't the client. Adjusters get a message, not answers.</p>
-        <p class="outcome">No more "please leave a message." Every caller gets an answer and a next step.</p>
+<!-- 4. watch him work: the proof -->
+<section class="sec" id="work">
+  <div class="wrap">
+    <h2>Watch him work.</h2>
+    <p class="sub">These are recordings of the real Boris app. You ask. He works through it step by step. He checks with you before anything that matters.</p>
+    <div class="show" data-show>
+      <div class="show__pick"><div class="seg" role="tablist" aria-label="Business or life"><button type="button" role="tab" aria-selected="true" data-group="business">Business</button><button type="button" role="tab" aria-selected="false" data-group="life">Life</button></div><div class="chips" data-chips="business"><button class="chip" type="button" aria-pressed="false" data-s="brief" data-title="Your morning brief, before your coffee." data-you="Morning. What did I miss?" data-ask="He asks before he answers anything for you.">Morning brief</button><button class="chip" type="button" aria-pressed="false" data-s="inbox" data-title="Inbox sorted. Replies drafted." data-you="Clear my inbox. Draft replies for anything that needs one." data-ask="Nothing is sent until you say so.">Inbox</button><button class="chip" type="button" aria-pressed="false" data-s="lead" data-title="A new lead, answered at 8:56 PM." data-you="Did any leads come in tonight?" data-ask="He follows the rules you set, and asks before anything new.">New lead</button><button class="chip" type="button" aria-pressed="false" data-s="ads" data-title="Your ads, checked. Your budget, untouched." data-you="How are the ads doing this week?" data-ask="He never moves a dollar of spend without your OK.">Ads</button><button class="chip" type="button" aria-pressed="false" data-s="invoice" data-title="Overdue invoices, chased politely." data-you="Who owes us money?" data-ask="The reminders wait for your OK.">Invoices</button><button class="chip" type="button" aria-pressed="false" data-s="page" data-title="A landing page, built and ready to review." data-you="Build a landing page for the spring tune-up special. $89, ends April 30." data-ask="It stays private until you tell him to publish.">Landing page</button></div><div class="chips" data-chips="life" hidden><button class="chip" type="button" aria-pressed="false" data-s="party" data-title="The birthday party, handled." data-you="Plan Mia&#x27;s 7th birthday. 12 kids, under $400, a Saturday in May." data-ask="He asks before he books or pays for anything.">Birthday party</button><button class="chip" type="button" aria-pressed="false" data-s="calendar" data-title="The family calendar, in sync." data-you="Add Sam&#x27;s soccer schedule to the family calendar and tell me what clashes." data-ask="He asks before he moves an appointment.">Family calendar</button><button class="chip" type="button" aria-pressed="false" data-s="rental" data-title="A guest&#x27;s question, answered at 1:14 AM." data-you="Any messages about the cabin overnight?" data-ask="He follows your house rules, and asks before anything else.">Rental guest</button><button class="chip" type="button" aria-pressed="false" data-s="travel" data-title="The trip, found and held." data-you="Find flights to Denver, the 12th to the 15th. Mornings, aisle seat." data-ask="He never pays for anything without your OK.">Travel</button><button class="chip" type="button" aria-pressed="false" data-s="bills" data-title="Bills and renewals, spotted early." data-you="Anything renewing this month I should know about?" data-ask="He asks before he cancels anything.">Bills</button></div></div>
+      <div class="phone"><video muted playsinline loop preload="none" width="640" height="1388" poster="/img/app/brief.jpg" src="/img/app/brief.mp4"></video></div>
+      <div class="cap" aria-live="polite">
+        <h3 data-cap-title>Your morning brief, before your coffee.</h3>
+        <p class="cap__you" data-cap-you>You: “Morning. What did I miss?”</p>
+        <p class="cap__ask" data-cap-ask>He asks before he answers anything for you.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. why he's different: one table. Facts: ../research-v4.md -->
+<section class="sec" id="different">
+  <div class="wrap">
+    <h2>Can't a $100 app do that?</h2>
+    <p class="sub">Parts of it, yes. The AI apps are good software. The difference is who does the setting up, the running and the fixing. With an app, that's you.</p>
+    <div class="card cmp" role="table" aria-label="Boris compared with AI apps and a human assistant">
+      <div class="cmp__row" role="row"><span class="cmp__corner" role="columnheader"><span class="sr">What you get</span></span><span role="columnheader">Boris</span><span role="columnheader">AI apps<small>Grok Bot, Dots, Cowork…</small></span><span role="columnheader">A human assistant</span></div>
+      <div class="cmp__row" role="row"><span role="rowheader">Does the work in your tools, and asks first</span><span role="cell">Yes</span><span role="cell">Yes, once you've set it up</span><span role="cell">Yes</span></div>
+      <div class="cmp__row" role="row"><span role="rowheader">Works nights and weekends</span><span role="cell">Yes, while his computer is on</span><span role="cell">Yes</span><span role="cell">Not usually</span></div>
+      <div class="cmp__row" role="row"><span role="rowheader">Remembers you</span><span role="cell">Yes. Kept on your computer</span><span role="cell">Most do. Kept in their cloud</span><span role="cell">Yes</span></div>
+      <div class="cmp__row" role="row"><span role="rowheader">Who sets it up and keeps it running</span><span role="cell">Our team</span><span role="cell">You</span><span role="cell">You hire, train and manage</span></div>
+      <div class="cmp__row" role="row"><span role="rowheader">Where it lives</span><span role="cell">A computer you own</span><span role="cell">Their cloud, in most cases</span><span role="cell">Doesn't apply</span></div>
+      <div class="cmp__row" role="row"><span role="rowheader">What it costs</span><span role="cell">$297 or $597 a month, after setup</span><span role="cell">$20 to $200 a month on most plans</span><span role="cell">About $76,600 a year, full-time</span></div>
+    </div>
+    <p class="land">$100 gets you a tool. Boris is a hire we set up, manage and grow.</p>
+    <p class="fine">"AI apps" means self-serve AI agents such as Grok Bot (xAI), Dots in ChatGPT (OpenAI) and Claude Cowork (Anthropic), as described on their own public pages on November 28, 2026. Those names are trademarks of their owners, and their plans change often. Human assistant: US median salary for executive assistants, before benefits and taxes (Bureau of Labor Statistics 2025 wage data, via O*NET). Boris isn't a person, and a good assistant does things he can't.</p>
+  </div>
+</section>
+
+<!-- 6. the offer -->
+<section class="sec" id="offer">
+  <div class="wrap">
+    <article class="card plan deal" id="deal" data-cyber hidden>
+      <p class="eyebrow"><span data-cy="name">Cyber Monday</span> · <span data-cy="left">20</span> of <span data-cy="total">20</span> spots left</p>
+      <h3>Boris Personal</h3>
+      <p class="price"><b><span data-cy="setup">$497</span></b> setup <s><span data-cy="regular">$2,497</span></s><span><b><span data-cy="monthly">$297</span></b> a month care plan, starting <span data-cy="trial">14</span> days after you buy</span></p>
+      <dl>
+        <div><dt>What you get</dt><dd>The whole Boris, on your Mac. Our team sets him up around your email, calendar and routines, builds 1 new job for him each month, and handles updates, fixes and support.</dd></div>
+        <div><dt>What you need</dt><dd>An Apple-silicon Mac (M1 or newer) on recent macOS that stays on when you want Boris working. And your own Claude account, paid to Anthropic. We recommend Claude Max, about $100 a month.</dd></div>
+        <div><dt>The terms</dt><dd><span data-cy="min">3</span>-month minimum on the care plan, then month to month. We set up every Boris ourselves, so there are <span data-cy="total">20</span> spots. The deal ends <span data-cy="ends">Monday 11:59 PM CT</span>. <span class="clock" data-cy-clock></span></dd></div>
+        <div data-guarantee><dt>Our promise</dt><dd>Working within <span data-cy="gdays">14</span> days of your kickoff call, or your first month of care is free.</dd></div>
+      </dl>
+      <a class="btn btn--block" href="https://api.leadconnectorhq.com/widget/booking/ys5VGNHlqc0LOathxxMi" target="_blank" rel="noopener" data-claim><span>Claim a <span data-cy="name">Cyber Monday</span> spot, <span data-cy="setup">$497</span></span></a><p class="fine" data-claim-note hidden>This opens our calendar. Pick a time for your kickoff call and we'll send your checkout link.</p>
+      <p class="small">Running a business? Ask about Business on your kickoff call.</p>
     </article>
-
-    <article class="jobx" id="job-intake">
-      <figure class="phone"><img src="img/demo-intake.webp" width="560" height="1212" loading="lazy" alt="Boris app, Intake Specialist: 9 intakes, 7 good cases, 3 signed, 9 seconds to call a lead back, and a new lead Boris already took the intake for"></figure>
-      <div class="jobx__copy">
-        <p class="jobx__role"><svg class="i" aria-hidden="true"><use href="#i-clipboard-list"/></svg>Intake Specialist</p>
-        <h3>Qualifies the case while the caller is still on the line.</h3>
-        <ul class="ticks">
-          <li><svg class="i" aria-hidden="true"><use href="#i-circle-check"/></svg>Asks your questions: incident date, injuries, treatment, insurance, liability</li>
-          <li><svg class="i" aria-hidden="true"><use href="#i-circle-check"/></svg>Checks the statute of limitations and flags close deadlines</li>
-          <li><svg class="i" aria-hidden="true"><use href="#i-circle-check"/></svg>Scores every case on your firm's own rules</li>
-          <li><svg class="i" aria-hidden="true"><use href="#i-circle-check"/></svg>Sends the retainer for e-sign once an attorney says OK</li>
-          <li><svg class="i" aria-hidden="true"><use href="#i-circle-check"/></svg>Calls web leads back in seconds, and chases unsigned leads until they sign or say no</li>
-        </ul>
-        <p class="asks"><b>Asks first:</b> before a retainer goes out, and before he turns anyone away.</p>
-        <p class="outcome">Good cases get signed before another firm calls them back.</p>
-      </div>
-    </article>
-
-    <article class="jobx" id="job-case">
-      <figure class="phone"><img src="img/demo-casemanager.webp" width="560" height="1212" loading="lazy" alt="Boris app, Case Manager: 38 clients updated, 6 'where's my case' calls answered from the file, 4 records out"></figure>
-      <div class="jobx__copy">
-        <p class="jobx__role"><svg class="i" aria-hidden="true"><use href="#i-folder-open"/></svg>Case Manager &amp; Paralegal</p>
-        <h3>The chasing, done. Every file keeps moving.</h3>
-        <ul class="ticks">
-          <li><svg class="i" aria-hidden="true"><use href="#i-circle-check"/></svg>Calls records desks until the medical records and bills come in</li>
-          <li><svg class="i" aria-hidden="true"><use href="#i-circle-check"/></svg>Checks in with every client each week, in English or Spanish</li>
-          <li><svg class="i" aria-hidden="true"><use href="#i-circle-check"/></svg>Tracks treatment: still treating, next visit, discharged</li>
-          <li><svg class="i" aria-hidden="true"><use href="#i-circle-check"/></svg>Answers "where's my case?" straight from the file</li>
-          <li><svg class="i" aria-hidden="true"><use href="#i-circle-check"/></svg>Watches lien balances, the PIP clock and every deadline</li>
-          <li><svg class="i" aria-hidden="true"><use href="#i-circle-check"/></svg>Builds the demand-prep packet (records, bills, treatment timeline) for attorney review</li>
-        </ul>
-        <p class="asks"><b>Asks first:</b> demands, lien deals, settlement numbers and anything that goes out with money attached.</p>
-        <div class="outcome outcome--big"><strong>200</strong><span>files per case manager, instead of 100.</span></div>
-        <p class="est">Our estimate: about 29 hours a week saved for every 100 cases. We measure it with each pilot firm.</p>
-      </div>
-    </article>
-
-    <article class="jobx" id="job-marketing">
-      <figure class="phone"><img src="img/demo-marketing.webp" width="560" height="1212" loading="lazy" alt="Boris app, Marketing: cost per signed case by source, leads this month and signed cases (sample spend)"></figure>
-      <div class="jobx__copy">
-        <p class="jobx__role"><svg class="i" aria-hidden="true"><use href="#i-chart-column"/></svg>Marketing</p>
-        <h3>Reports what every signed case really cost.</h3>
-        <ul class="ticks">
-          <li><svg class="i" aria-hidden="true"><use href="#i-circle-check"/></svg>Tags every lead with where it came from: ads, referrals, Google, word of mouth</li>
-          <li><svg class="i" aria-hidden="true"><use href="#i-circle-check"/></svg>Shows cost per signed case by source, every morning</li>
-          <li><svg class="i" aria-hidden="true"><use href="#i-circle-check"/></svg>Flags sources that bring calls but no cases</li>
-          <li><svg class="i" aria-hidden="true"><use href="#i-circle-check"/></svg>Asks happy clients for reviews and tracks referrals</li>
-        </ul>
-        <p class="asks"><b>Asks first:</b> before any review request or message goes out to a client.</p>
-        <p class="outcome">The analyst: you see what's working. He reports; the Ads Manager runs the ads.</p>
-      </div>
-    </article>
-
-    <article class="jobx" id="job-ads">
-      <figure class="phone"><img src="img/demo-ads.webp" width="560" height="1212" loading="lazy" alt="Boris app, Ads: what the Ads Manager did this week (new ads launched, budget moved, a losing ad paused) and two changes waiting for approval"></figure>
-      <div class="jobx__copy">
-        <p class="jobx__role"><svg class="i" aria-hidden="true"><use href="#i-target"/></svg>Ads Manager</p>
-        <h3>Runs your ads for signed cases, not clicks.</h3>
-        <ul class="ticks">
-          <li><svg class="i" aria-hidden="true"><use href="#i-circle-check"/></svg>Connects to your Meta, Google Ads and Google Local Services accounts</li>
-          <li><svg class="i" aria-hidden="true"><use href="#i-circle-check"/></svg>Launches and tests new ads for each kind of case</li>
-          <li><svg class="i" aria-hidden="true"><use href="#i-circle-check"/></svg>Moves budget toward what actually signs cases, and pauses the losers</li>
-          <li><svg class="i" aria-hidden="true"><use href="#i-circle-check"/></svg>Watches cost per signed case every day</li>
-          <li><svg class="i" aria-hidden="true"><use href="#i-circle-check"/></svg>Sends you a plain-English report every week</li>
-        </ul>
-        <p class="asks"><b>Asks first:</b> before any budget increase, any new campaign and any new ad going live. Ad copy follows your state bar's lawyer-advertising rules, and your firm approves every new ad. He never promises results or quotes case values.</p>
-        <p class="outcome">Your media buyer, who sees every lead all the way to a signed retainer. An add-on job.</p>
-      </div>
-    </article>
-    <p class="next"><a class="btn btn--primary" href="#try" data-cta="try">Book a demo</a><span>See every job on a 20-minute call.</span></p>
-  </div>
-</section>
-
-<!-- 5 · Boris Chat: just tell him -->
-<section class="sec" id="chat">
-  <div class="wrap">
-    <div class="chat__intro">
-      <p class="eyebrow">Boris Chat</p>
-      <h2>Just tell him. In plain English.</h2>
-      <p class="sub">Text Boris or chat with him in the app, like you would your best employee. He does it, asks first when it matters, and reports back with a receipt.</p>
-    </div>
-    <div class="threads">
-      <div class="thread" aria-label="Example chat: call back last night's leads">
-        <p class="thread__who">Managing partner · 8:02 AM</p>
-        <p class="bub bub--me">Call back everyone from last night who didn't sign.</p>
-        <p class="bub bub--b">On it. 6 people called after 6 PM and haven't signed. Calling them now, and texting anyone who doesn't pick up.</p>
-        <div class="bub bub--b bub--receipt"><p class="receipt__h"><svg class="i i--ok" aria-hidden="true"><use href="#i-circle-check"/></svg>Done · 8:41 AM</p><p>Reached 4 · 2 consults booked (Thu 10:00, Fri 1:30) · 1 not a case · 2 texted. All logged in their files.</p></div>
-      </div>
-      <div class="thread" aria-label="Example chat: where are the records">
-        <p class="thread__who">Case manager · 10:15 AM</p>
-        <p class="bub bub--me">Where are the records for Martinez?</p>
-        <p class="bub bub--b">Southside Rehab sent the bills on 10/14. The ER records from Methodist are still out: requested 10/2, followed up 10/9 and 10/16. Next call is Monday. Want me to call them today instead?</p>
-        <p class="bub bub--me">Yes, today.</p>
-        <p class="bub bub--b">Calling now. I'll tell you what they say.</p>
-      </div>
-      <div class="thread" aria-label="Example chat: send the retainer">
-        <p class="thread__who">Attorney · 2:38 PM</p>
-        <p class="bub bub--me">Send the retainer to the 2pm lead.</p>
-        <div class="bub bub--b"><p>That's Dana Price: rear-ended on I-10, in treatment, scored 84. A sign-up, so I'm asking first.</p><p class="bub__ask"><span class="chip chip--dark">Send it</span><span class="chip">Not yet</span></p></div>
-        <p class="bub bub--me">Send it.</p>
-        <div class="bub bub--b bub--receipt"><p class="receipt__h"><svg class="i i--ok" aria-hidden="true"><use href="#i-circle-check"/></svg>Sent for e-sign · 2:41 PM</p><p>I'll text Dana a reminder tonight if it isn't signed.</p></div>
-      </div>
-    </div>
-    <p class="caption">Example chats with a fictional firm.</p>
-    <p class="next"><a class="btn btn--primary" href="#try" data-cta="try">Book a demo</a><span>Watch him take a job on the demo.</span></p>
-  </div>
-</section>
-
-<!-- 6 · the Firm Brain: persistent memory (the moat) -->
-<section class="brain" id="brain">
-  <div class="wrap">
-    <p class="eyebrow eyebrow--light">The Firm Brain</p>
-    <h2>One brain for your whole firm. He never forgets.</h2>
-    <p class="sub sub--light">Every call, text, email, note and case update goes into one place that belongs to your firm. Every job Boris does draws on it, and your whole team can ask it anything.</p>
-
-    <div class="flow" role="img" aria-label="Calls, texts, email, case software, calendar and team notes flow into the Firm Brain. The Firm Brain powers the Receptionist, Intake, Case Manager, Paralegal, Marketing, Ads Manager and Chat.">
-      <ul class="flow__col">
-        <li><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>Calls</li>
-        <li><svg class="i" aria-hidden="true"><use href="#i-message-square"/></svg>Texts</li>
-        <li><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg>Email</li>
-        <li><svg class="i" aria-hidden="true"><use href="#i-folder-open"/></svg>Case software</li>
-        <li><svg class="i" aria-hidden="true"><use href="#i-calendar"/></svg>Calendar</li>
-        <li><svg class="i" aria-hidden="true"><use href="#i-users"/></svg>Team notes</li>
-      </ul>
-      <span class="flow__arrow" aria-hidden="true"><svg class="i"><use href="#i-arrow-right"/></svg></span>
-      <div class="flow__core">
-        <span class="bm bm--idle" style="--s:72px" aria-hidden="true"><svg viewBox="0 0 48 48" width="72" height="72"><circle class="bm__orb" cx="24" cy="24" r="24"/><g class="bm__b"><path d="M74 0H294A146 146 0 0 1 440 146V198A146 146 0 0 1 294 344H0V74A74 74 0 0 1 74 0ZM0 228H316A160 160 0 0 1 476 388V412A160 160 0 0 1 316 572H74A74 74 0 0 1 0 498V228ZM116 116V228H294A30 30 0 0 0 324 198V146A30 30 0 0 0 294 116ZM116 344V456H316A44 44 0 0 0 360 412V388A44 44 0 0 0 316 344ZM116 228L116 344L278.08 344L118 228ZM116 228L116 344L278.08 344L118 228Z" transform="translate(14.31 12) scale(0.04196)"/></g></svg></span>
-        <b>Your Firm Brain</b>
-        <span>Every caller, case, conversation and rule</span>
-      </div>
-      <span class="flow__arrow" aria-hidden="true"><svg class="i"><use href="#i-arrow-right"/></svg></span>
-      <ul class="flow__col flow__col--out">
-        <li><svg class="i" aria-hidden="true"><use href="#i-phone-incoming"/></svg>Receptionist</li>
-        <li><svg class="i" aria-hidden="true"><use href="#i-clipboard-list"/></svg>Intake</li>
-        <li><svg class="i" aria-hidden="true"><use href="#i-users"/></svg>Case Manager</li>
-        <li><svg class="i" aria-hidden="true"><use href="#i-file-text"/></svg>Paralegal</li>
-        <li><svg class="i" aria-hidden="true"><use href="#i-chart-column"/></svg>Marketing</li>
-        <li><svg class="i" aria-hidden="true"><use href="#i-target"/></svg>Ads Manager</li>
-        <li><svg class="i" aria-hidden="true"><use href="#i-message-square"/></svg>Chat</li>
-      </ul>
-    </div>
-
-    <div class="brain__grid">
-      <ul class="mem">
-        <li><svg class="i" aria-hidden="true"><use href="#i-history"/></svg><div><h3>Remembers every caller</h3><p>Someone calls back three weeks later? He knows who they are, what happened and what was promised.</p></div></li>
-        <li><svg class="i" aria-hidden="true"><use href="#i-folder-open"/></svg><div><h3>Every case, every conversation</h3><p>Each call, text and update lands in the file, so the next step always starts where the last one ended.</p></div></li>
-        <li><svg class="i" aria-hidden="true"><use href="#i-list-checks"/></svg><div><h3>Your rules and preferences</h3><p>"Trucking cases go to Reyes." "No consults on Fridays." Tell him once. He follows it on every job.</p></div></li>
-        <li><svg class="i" aria-hidden="true"><use href="#i-users"/></svg><div><h3>Shared by the whole team</h3><p>Attorneys, intake, case managers: one source of truth. No more "who talked to this client last?"</p></div></li>
-        <li><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg><div><h3>Nothing walks out the door</h3><p>When a case manager leaves, what they knew stays. The brain belongs to your firm.</p></div></li>
-        <li><svg class="i" aria-hidden="true"><use href="#i-search"/></svg><div><h3>Ask him anything about any case</h3><p>"When did Marcus last see his doctor?" You get the answer and where it came from.</p></div></li>
-      </ul>
-      <div class="memcard" aria-label="Example: what Boris remembers about a client">
-        <p class="memcard__label">Firm Brain · Marcus Bell</p>
-        <ul>
-          <li><time>Aug 14</time><span>Rear-end on Loop 410. Signed same day.</span></li>
-          <li><time>Sep 3</time><span>Prefers texts after 5 PM. Spanish for his mom's calls.</span></li>
-          <li><time>Oct 2</time><span>Finished physical therapy. Discharged.</span></li>
-          <li><time>Oct 9</time><span>Final bills requested from Southside Rehab.</span></li>
-          <li><time>Oct 24</time><span>Called asking for status. Booked with Attorney Reyes, Thu 2 PM.</span></li>
-        </ul>
-        <p class="memcard__foot">Example client at a fictional firm.</p>
-      </div>
-    </div>
-
-    <div class="moat">
-      <p><b>Why it matters:</b> an answering service forgets the caller when it hangs up. A one-trick AI receptionist starts from zero on every call. Boris remembers, so every job he does gets better the longer he works for you.</p>
-    </div>
-    <p class="next next--dark"><a class="btn btn--primary" href="#try" data-cta="try">Book a demo</a><span>See the demo firm's brain answer.</span></p>
-  </div>
-</section>
-
-<!-- 6b · the phones, one job among many: example calls (fictional) -->
-<section class="sec" id="calls">
-  <div class="wrap">
-    <p class="eyebrow">Hear Boris on the phone</p>
-    <h2>When the phone rings, he's on it too.</h2>
-    <p class="sub">The phones are one of his jobs. Three example calls: press play and follow along, then see what Boris did the moment he hung up.</p>
-    <div class="calls" id="callsBox">
-      <div class="calls__tabs" role="tablist" aria-label="Example calls">
-        <button class="ctab" role="tab" id="tab-late" aria-controls="callPanel" aria-selected="true" data-call="late"><b>11:40 PM</b><span>New car-wreck case</span></button>
-        <button class="ctab" role="tab" id="tab-spanish" aria-controls="callPanel" aria-selected="false" data-call="spanish" tabindex="-1"><b>En español</b><span>Slip and fall</span></button>
-        <button class="ctab" role="tab" id="tab-status" aria-controls="callPanel" aria-selected="false" data-call="status" tabindex="-1"><b>Existing client</b><span>"What's going on with my case?"</span></button>
-      </div>
-      <div class="call" id="callPanel" role="tabpanel" aria-labelledby="tab-late">
-        <div class="call__player">
-          <div class="call__head">
-            <button class="call__play" id="callPlay" type="button" aria-label="Play the call"><svg class="i" aria-hidden="true"><use href="#i-play"/></svg></button>
-            <div class="call__meta">
-              <p class="call__title" id="callTitle">New caller · 11:40 PM</p>
-              <p class="call__tag">Example call · fictional firm and caller</p>
-            </div>
-            <span class="call__time" id="callTime">0:00</span>
-          </div>
-          <div class="call__bar" aria-hidden="true"><i id="callBar"></i></div>
-          <ol class="tx" id="callTx" aria-live="polite"></ol>
-          <button class="linkbtn" id="callAll" type="button">Show the whole transcript</button>
-          <audio id="callAudio" preload="none"></audio>
-        </div>
-        <div class="call__after">
-          <div class="card">
-            <p class="card__label"><svg class="i" aria-hidden="true"><use href="#i-file-text"/></svg>After-call summary</p>
-            <p class="card__h" id="callSumH"></p>
-            <p class="card__p" id="callSum"></p>
-            <dl class="kv" id="callKv"></dl>
-          </div>
-          <div class="card">
-            <p class="card__label"><svg class="i" aria-hidden="true"><use href="#i-list-checks"/></svg>What Boris did next</p>
-            <ul class="acts" id="callActs"></ul>
-          </div>
-        </div>
-      </div>
-    </div>
-    <p class="caption">Fictional firm, callers and attorney. The voices are AI-generated.</p>
-    <p class="next"><a class="btn btn--primary" href="#try" data-cta="try">Book a demo</a><span>Hear more calls on the demo.</span></p>
-  </div>
-</section>
-
-<!-- 7 · compare: categories table + named AI-agent table (public product info, Oct 2026) -->
-<section class="sec sec--tint" id="compare">
-  <div class="wrap wrap--narrow">
-    <p class="eyebrow">Why Boris</p>
-    <h2>Other AI agents need you to build them. Boris is already on the job.</h2>
-    <p class="cmp__sub">Dots, Grok Bot, Muse and Cowork are impressive general assistants. You still have to set them up, teach them your firm and check their work. Boris is already trained for a PI firm and on the job.</p>
-    <div class="cmp cmp--2" role="region" aria-label="General AI agents vs Boris" tabindex="0">
-      <table>
-        <thead><tr><th scope="col"><span class="sr">Task</span></th><th scope="col">General AI agents<span class="cmp__names">Dots · Grok Bot · Muse · Cowork</span></th><th scope="col" class="cmp__us">Boris</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Answers your firm's phone 24/7, in English or Spanish</th><td><span class="cmp__p">No phone line</span></td><td class="cmp__us"><svg class="i i--ok" role="img" aria-label="Yes"><use href="#i-circle-check"/></svg></td></tr>
-          <tr><th scope="row">Screens, scores and books the case while the caller is still on the line</th><td><span class="cmp__p">Not built for calls</span></td><td class="cmp__us"><svg class="i i--ok" role="img" aria-label="Yes"><use href="#i-circle-check"/></svg></td></tr>
-          <tr><th scope="row">Calls web leads back in seconds and chases unsigned leads until they sign</th><td><span class="cmp__p">Waits for you to ask</span></td><td class="cmp__us"><svg class="i i--ok" role="img" aria-label="Yes"><use href="#i-circle-check"/></svg></td></tr>
-          <tr><th scope="row">Chases records desks and checks in with every client each week</th><td><span class="cmp__p">Waits for you to ask</span></td><td class="cmp__us"><svg class="i i--ok" role="img" aria-label="Yes"><use href="#i-circle-check"/></svg></td></tr>
-          <tr><th scope="row">Already knows PI: statute deadlines, PIP, liens, demand packets</th><td><span class="cmp__p">You teach it</span></td><td class="cmp__us"><svg class="i i--ok" role="img" aria-label="Yes"><use href="#i-circle-check"/></svg></td></tr>
-          <tr><th scope="row">Remembers every call, case and client, shared by your whole firm</th><td><span class="cmp__p">Remembers per user</span></td><td class="cmp__us"><svg class="i i--ok" role="img" aria-label="Yes"><use href="#i-circle-check"/></svg></td></tr>
-          <tr><th scope="row">Runs your ads and reports cost per signed case</th><td><span class="cmp__p">Can't see your cases</span></td><td class="cmp__us"><svg class="i i--ok" role="img" aria-label="Yes"><use href="#i-circle-check"/></svg></td></tr>
-          <tr><th scope="row">Asks the attorney first: retainers, money, anything legal</th><td><span class="cmp__p">General-purpose rules</span></td><td class="cmp__us"><svg class="i i--ok" role="img" aria-label="Yes"><use href="#i-circle-check"/></svg></td></tr>
-          <tr><th scope="row">Every action logged for your firm to review</th><td><span class="cmp__p">Chat history</span></td><td class="cmp__us"><svg class="i i--ok" role="img" aria-label="Yes"><use href="#i-circle-check"/></svg></td></tr>
-          <tr><th scope="row">Set up for you, live in 3 business days</th><td><span class="cmp__p">You build and maintain it</span></td><td class="cmp__us"><svg class="i i--ok" role="img" aria-label="Yes"><use href="#i-circle-check"/></svg></td></tr>
-          <tr><th scope="row">How you pay</th><td><span class="cmp__p">Per person, plus your time</span></td><td class="cmp__us"><span class="cmp__p"><b>Flat monthly, whole firm included</b></span></td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="caption">Dots (OpenAI), Grok Bot (xAI), Muse (Meta) and Claude Cowork (Anthropic) are trademarks of their owners. Based on their public product information as of October 2026.</p>
-  </div>
-</section>
-
-<!-- 8 · the cost of doing nothing -->
-<section class="sec" id="math">
-  <div class="wrap math">
-    <div>
-      <p class="eyebrow">The math</p>
-      <h2>What do missed calls cost your firm?</h2>
-      <p class="sub">Put in your own numbers. The starting values are only an example.</p>
-      <p class="next next--left"><a class="btn btn--primary" href="#try" data-cta="try">Book a demo</a></p>
-    </div>
-    <form class="calc" id="calc" aria-describedby="calcOut">
-      <div class="field"><label for="c-calls">New-case calls a month</label><input id="c-calls" type="number" inputmode="numeric" min="0" step="1" value="60"></div>
-      <div class="field"><label for="c-miss">Share you miss <span>(%)</span></label><input id="c-miss" type="number" inputmode="numeric" min="0" max="100" step="1" value="30"></div>
-      <div class="field"><label for="c-sign">Share that would sign <span>(%)</span></label><input id="c-sign" type="number" inputmode="numeric" min="0" max="100" step="1" value="20"></div>
-      <div class="field"><label for="c-fee">Your average fee per case <span>($)</span></label><input id="c-fee" type="number" inputmode="numeric" min="0" step="500" value="5000"></div>
-      <output class="calc__out" id="calcOut" for="c-calls c-miss c-sign c-fee" aria-live="polite"><span class="calc__n" id="calcCases">3.6</span> signed cases a month walk to another firm. That's about <b id="calcMoney">$18,000</b> in fees, every month.</output>
-    </form>
-  </div>
-</section>
-
-<!-- 9 · the offer (stack; founding + guarantee are config-gated, OFF on live) -->
-<section class="sec sec--tint" id="offer">
-  <div class="wrap">
-    <p class="eyebrow" id="offerEyebrow">What you get</p>
-    <h2 id="offerH">Hire Boris. We do the setup.</h2>
-    <p class="sub" id="offerSub">You don't learn new software. We build Boris on your firm, test him on your calls and turn him on job by job.</p>
-    <div class="offer">
-      <ul class="stack" id="stack">
-        <li><svg class="i" aria-hidden="true"><use href="#i-user-check"/></svg><div><h3>Boris on every job, one plan</h3><p>Receptionist, Intake and Marketing, set up together. Add the Ads Manager any time; Case Manager and Paralegal are in early access.</p></div></li>
-        <li><svg class="i" aria-hidden="true"><use href="#i-brain"/></svg><div><h3>Your own Firm Brain</h3><p>Loaded with your intake questions, rules, team and open cases before his first call.</p></div></li>
-        <li><svg class="i" aria-hidden="true"><use href="#i-folder-open"/></svg><div><h3>Done-for-you setup</h3><p>Phones, case software, email, calendar and e-sign. Your team keeps working the way it does.</p></div></li>
-        <li><svg class="i" aria-hidden="true"><use href="#i-message-square"/></svg><div><h3>The Boris app for your whole firm</h3><p>Chat, calls, jobs and the full activity log. No per-user fees.</p></div></li>
-        <li><svg class="i" aria-hidden="true"><use href="#i-chart-column"/></svg><div><h3>A monthly cost-per-case report</h3><p>Signed cases tied to what you spent to get them.</p></div></li>
-        <li data-flag="founding" hidden><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg><div><h3>Founding price, locked for life</h3><p>Your monthly price never goes up for as long as you stay.</p></div></li>
-      </ul>
-      <aside class="side">
-        <div class="founding" data-flag="founding" hidden>
-          <p class="eyebrow eyebrow--light">Founding firms</p>
-          <h3 id="foundName">The Boris Founding Firm Program</h3>
-          <p id="foundLine">One personal injury firm per market. Once your metro is taken, it's closed.</p>
-          <p class="founding__left" id="foundLeft" hidden></p>
-        </div>
-        <div class="guarantee" data-flag="guarantee" hidden>
-          <svg class="i" aria-hidden="true"><use href="#i-shield-check"/></svg>
-          <h3 id="guarName">The Every Call Guarantee</h3>
-          <p id="guarLine"></p>
-          <p class="guarantee__fine" id="guarFine"></p>
-        </div>
-        <div class="start">
-          <h3>How to start</h3>
-          <ol>
-            <li><b>1</b><span>Book a demo. It takes 30 seconds.</span></li>
-            <li><b>2</b><span>We walk you through Boris on a sample PI firm in 20 minutes.</span></li>
-            <li><b>3</b><span>We set him up on your firm, live in 3 business days.</span></li>
-          </ol>
-          <a class="btn btn--primary btn--block" href="#try" data-cta="try">Book a demo</a>
-        </div>
-      </aside>
-    </div>
-  </div>
-</section>
-
-<!-- 9b · proof slots (config-gated; OFF on live; never filled with made-up results) -->
-<section class="sec" id="proof" data-flag="proof" hidden>
-  <div class="wrap">
-    <p class="eyebrow">Results</p>
-    <h2>Real firm results go here.</h2>
-    <div class="proof">
-      <div class="proof__slot">Placeholder: first pilot firm's answered-call rate</div>
-      <div class="proof__slot">Placeholder: signed cases, before and after</div>
-      <div class="proof__slot">Placeholder: an attorney quote, with permission</div>
-    </div>
-  </div>
-</section>
-
-<!-- 10 · risk reversal: guardrails + your systems -->
-<section class="sec" id="trust">
-  <div class="wrap">
-    <p class="eyebrow">Guardrails</p>
-    <h2>He just does it. And asks first when it matters.</h2>
-    <p class="sub">Boris does the work. Your attorneys make the calls.</p>
-    <ul class="rules">
-      <li><svg class="i" aria-hidden="true"><use href="#i-scale"/></svg><div><h3>No legal advice</h3><p>He answers questions about the process, then hands anything legal to an attorney.</p></div></li>
-      <li><svg class="i" aria-hidden="true"><use href="#i-hand-coins"/></svg><div><h3>Never negotiates or signs</h3><p>He logs offers and drafts for the attorney. He never answers one, signs or files.</p></div></li>
-      <li><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><div><h3>Says he's an AI, first</h3><p>Every call opens with "this call is recorded, and I'm an AI assistant."</p></div></li>
-      <li><svg class="i" aria-hidden="true"><use href="#i-user-check"/></svg><div><h3>Attorney approves what matters</h3><p>Sign-ups, demands, lien deals, settlement numbers and anything you mark "ask me first".</p></div></li>
-      <li><svg class="i" aria-hidden="true"><use href="#i-list-checks"/></svg><div><h3>Every action logged</h3><p>Who he called, what he changed, and who approved it. Your firm can read it any time.</p></div></li>
-      <li><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg><div><h3>Records wait for the paperwork</h3><p>He touches no medical records until the privacy agreements (BAAs) are signed.</p></div></li>
+    <h2>Every Boris is the whole Boris.</h2>
+    <p class="sub">There's no small version. You pick the hardware and how much our team does for you.</p>
+    <ul class="checks">
+      <li class="yes">He does the work.</li>
+      <li class="yes">He knows you.</li>
+      <li class="yes">He's yours, and he's looked after.</li>
     </ul>
-
-    <div class="split" id="systems">
-      <div class="split__copy">
-        <h3 class="split__h">Works inside your systems. No new software for your team.</h3>
-        <ul class="sys">
-          <li><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>Phones</li>
-          <li><svg class="i" aria-hidden="true"><use href="#i-folder-open"/></svg>Case management</li>
-          <li><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg>Email</li>
-          <li><svg class="i" aria-hidden="true"><use href="#i-calendar"/></svg>Calendar</li>
-          <li><svg class="i" aria-hidden="true"><use href="#i-file-text"/></svg>Documents</li>
-          <li><svg class="i" aria-hidden="true"><use href="#i-inbox"/></svg>Fax</li>
-          <li><svg class="i" aria-hidden="true"><use href="#i-pencil"/></svg>E-sign</li>
-        </ul>
-        <p class="h4">You set what he can do, per system.</p>
-        <dl class="rda">
-          <div><dt><svg class="i" aria-hidden="true"><use href="#i-eye"/></svg>Read</dt><dd>He can look, never change.</dd></div>
-          <div><dt><svg class="i" aria-hidden="true"><use href="#i-pencil"/></svg>Draft</dt><dd>He prepares it. A person sends it.</dd></div>
-          <div><dt><svg class="i" aria-hidden="true"><use href="#i-zap"/></svg>Act</dt><dd>He just does it, and asks first where you say so.</dd></div>
+    <div class="plans">
+      <article class="card plan">
+        <h3>Boris Personal</h3>
+        <p class="price"><b>$2,497</b> setup<span><b>$297</b> a month care plan</span></p>
+        <dl>
+          <div><dt>Hardware</dt><dd>Your own Mac. We check that it's up to the job.</dd></div>
+          <div><dt>Our team</dt><dd>Sets him up around your email, calendar and routines. Builds 1 new job for him each month. Updates, fixes and support.</dd></div>
         </dl>
+        <p class="small" data-cyber hidden>Through Monday: <span data-cy="setup">$497</span> setup. See the <span data-cy="name">Cyber Monday</span> deal above.</p>
+        <a class="btn btn--block" href="https://api.leadconnectorhq.com/widget/booking/ys5VGNHlqc0LOathxxMi" target="_blank" rel="noopener" data-book data-plan="personal">Book a call</a>
+      </article>
+      <article class="card plan">
+        <h3>Boris Business</h3>
+        <p class="price"><b>$4,997</b> setup<span><b>$597</b> a month care plan</span></p>
+        <dl>
+          <div><dt>Hardware</dt><dd>A Mac mini, included. It arrives ready to plug in, and it's yours.</dd></div>
+          <div><dt>Our team</dt><dd>Connects your business tools: CRM, ads, books and the rest. Builds 4 new jobs for him each month. Updates, fixes, a monthly tune-up call and priority support.</dd></div>
+        </dl>
+        <a class="btn btn--block" href="https://api.leadconnectorhq.com/widget/booking/ys5VGNHlqc0LOathxxMi" target="_blank" rel="noopener" data-book data-plan="business">Book a call</a>
+      </article>
+    </div>
+    <div class="card extras" data-extras>
+      <div data-founding>
+        <p class="eyebrow">The Founding 10</p>
+        <h3>The first 10 Business clients pay $3,497 for setup, not $4,997.</h3>
+        <ul>
+          <li>A kickoff call with our founder</li>
+          <li>Your morning brief, built in week one</li>
+          <li>3 extra jobs built in your first 30 days</li>
+          <li>Your care plan price locked while you stay</li>
+        </ul>
       </div>
-      <figure class="phone"><img src="img/demo-log.webp" width="560" height="1212" loading="lazy" alt="Boris app, What Boris did: every action with the time, the job, the connection it used and who approved it"></figure>
+      <div data-guarantee>
+        <p class="eyebrow">Our promise</p>
+        <h3>Working in 14 days, or your first month of care is free.</h3>
+        <p class="small">The 14 days start once we have access to the tools he needs. On Business, they start when your Mac mini arrives.</p>
+      </div>
     </div>
-    <p class="next"><a class="btn btn--primary" href="#try" data-cta="try">Book a demo</a><span>See his activity log on the demo.</span></p>
+    <p class="small">Need something bigger? Custom builds start at $10K, quoted first.</p>
+    <p class="fine">You bring your own Claude account, about $100–200 a month, paid to Anthropic directly. A job is one routine, like a weekly report or an invoice chase. If a tool needs custom development to connect, we quote it first.</p>
   </div>
 </section>
 
-<!-- 11 · FAQ -->
-<section class="sec sec--tint" id="faq">
+<!-- 7. how it starts -->
+<section class="sec" id="start">
+  <div class="wrap">
+    <h2>How it starts.</h2>
+    <ol class="steps">
+      <li class="card"><h3>A call</h3><p>Tell us about your week, at work and at home. We map what he takes off your plate first.</p></li>
+      <li class="card"><h3>We build your Boris</h3><p>We set him up, connect your tools and teach him how you work. It takes about a week.</p></li>
+      <li class="card"><h3>He goes to work</h3><p>You hand him jobs from his app, by typing or by talking. We keep him running.</p></li>
+    </ol>
+    <div class="card faq">
+      <details>
+        <summary>Is it safe?</summary>
+        <p>He runs on a computer you own. His memory and your files stay there, not on our servers. His thinking runs through your own Claude account, so what he works on is processed by Anthropic under your name. Our team connects to his computer only to set him up and look after him. He asks before he sends, spends or deletes, and you can stop him mid-job from the app.</p>
+      </details>
+      <details>
+        <summary>Do I need to be technical?</summary>
+        <p>No. We set everything up. You talk to him in his app, by typing or out loud.</p>
+      </details>
+      <details>
+        <summary>How long until he's working?</summary>
+        <p>About a week from your call. It can take longer if we're waiting on access to one of your tools, or on the Mac mini to arrive.</p>
+      </details>
+      <details>
+        <summary>What if he breaks?</summary>
+        <p>We monitor him and fix what breaks. That's what the care plan is for. If something looks wrong, message our team. And because he asks first, most mistakes stop at a question instead of a sent email.</p>
+      </details>
+      <details>
+        <summary>Can I cancel?</summary>
+        <p>Yes. The care plan is monthly. Cancel anytime, by email. The computer and everything on it stay yours, and Boris keeps running as he is. We stop updating and supporting him. The setup fee isn't refundable once we've started.</p>
+      </details>
+      <details>
+        <summary>What's the Claude account?</summary>
+        <p>Claude is the AI that Boris thinks with. It's made by Anthropic. You open your own account and pay Anthropic directly, about $100–200 a month. We help you set it up. It's in your name, so it stays yours if you ever leave us.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- 8. where he's going, and the one action -->
+<section class="sec end" id="next">
   <div class="wrap wrap--narrow">
-    <p class="eyebrow">Questions</p>
-    <h2>Straight answers.</h2>
-    <div class="faq">
-      <details><summary>How do I see it?<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p>Hit "Book a demo", fill in a short form and pick a time. In 20 minutes we walk you through the Boris app on a sample personal injury firm: his jobs, calls, chat and activity log, and how he would fit your firm.</p></details>
-      <details><summary>Does he remember everything?<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p>Yes. Each firm gets one Firm Brain. Every call, text, email and note Boris handles goes into it, along with your rules and preferences. Your whole team shares it, and it stays with your firm when staff leave. You choose what he can read, and every action is in the activity log.</p></details>
-      <details><summary>Can I just tell him what to do?<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p>Yes. Text him or chat with him in the app in plain English: "call back last night's leads", "where are the records for Martinez?", "send the retainer to the 2pm lead". He does the routine on his own, asks first on anything that matters, and reports back.</p></details>
-      <details><summary>Is Boris a person?<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p>No. Boris is an AI employee. He says so at the start of every call, and every call is recorded.</p></details>
-      <details><summary>What does he do on his own, and what does he ask first?<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p>You decide. Out of the box he just does the routine: answers calls, calls leads back, chases records and bills, checks in with clients and logs it all. He asks first before sign-ups, anything legal and anything with money. You can move any action to "ask me first".</p></details>
-      <details><summary>Will he replace my staff?<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p>He takes the chasing: callbacks, check-ins, follow-ups, records. Your people keep the judgment calls. Most firms use him to grow the caseload without the next hire.</p></details>
-      <details><summary>Can he run our ads?<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p>Yes, as an add-on job: Ads Manager. Connect your Meta, Google Ads and Local Services accounts and he launches and tests ads, moves budget toward what signs cases and pauses the losers. He asks before any budget increase, new campaign or new ad, your firm approves every ad, and the copy follows your state bar's advertising rules. Marketing is a separate job: it reports where your cases come from.</p></details>
-      <details><summary>Does he work with our case software?<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p>Boris connects to the case software you already use, so nobody moves systems. Tell us yours on a walkthrough call and we'll show you how it fits.</p></details>
-      <details><summary>Can he give legal advice or settle a case?<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p>No. He never gives legal advice, never negotiates, never accepts an offer and never signs or files anything. Those go to your attorneys.</p></details>
-      <details><summary>Does he speak Spanish?<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p>Yes. He answers and checks in with clients in English or Spanish, and texts summaries in the caller's language.</p></details>
-      <details><summary>What about medical records?<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p>Boris handles no medical records until the privacy agreements (BAAs) are signed for your firm. Every request he sends uses your firm's own authorization forms.</p></details>
-      <details><summary>How is it priced?<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p><span id="faqPrice">One flat monthly price, never a percentage of fees or settlements. We go over pricing for your firm on the demo call.</span> <span id="faqAnnual"></span></p></details>
-      <details data-flag="guarantee" hidden><summary>Is there a guarantee?<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p id="faqGuar"></p></details>
-      <details data-flag="founding" hidden><summary>What does "one firm per market" mean?<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p>We take one personal injury firm per metro as a founding firm. Your competitors across town can't get Boris at founding terms while you're with us.</p></details>
-      <details><summary>How do we start?<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><p>Book a demo. On a 20-minute call we show you Boris on a sample firm and map him to yours. Then we set Boris up on your phones and software, load your Firm Brain and turn him on job by job, live within 3 business days.</p></details>
-    </div>
-  </div>
-</section>
-
-<!-- 12 · the one CTA: book a demo (10/29: pricing + purchase path removed) -->
-<section class="sec cta" id="try">
-  <div class="wrap cta__in">
-    <div class="cta__copy">
-      <p class="eyebrow">Book a demo</p>
-      <h2>See Boris work on a PI firm</h2>
-      <p class="sub">A 20-minute walkthrough of the real Boris app on a sample PI firm. His jobs, his calls, his chat, his activity log, and how he fits your firm.</p>
-      <ul class="ticks ticks--sm">
-        <li><svg class="i" aria-hidden="true"><use href="#i-circle-check"/></svg>20 minutes, on your schedule</li>
-        <li><svg class="i" aria-hidden="true"><use href="#i-circle-check"/></svg>Sample firm with demo data</li>
-        <li><svg class="i" aria-hidden="true"><use href="#i-circle-check"/></svg>Pricing for your firm, on the call</li>
-      </ul>
-    </div>
-    <form class="form" id="tryForm" novalidate>
-      <div class="hp" aria-hidden="true"><label for="f-website">Website</label><input id="f-website" name="website" tabindex="-1" autocomplete="off"></div>
-      <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
-      <div class="field"><label for="f-firm">Firm</label><input id="f-firm" name="firm" autocomplete="organization" required></div>
-      <div class="field"><label for="f-email">Work email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
-      <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required></div>
-      <div class="field"><label for="f-role">Your role</label>
-        <select id="f-role" name="role" required><option value="">Choose one</option><option>Owner or managing partner</option><option>Attorney</option><option>Intake or case manager</option><option>Operations or marketing</option><option>Other</option></select></div>
-      <div class="field"><label for="f-atty">Attorneys at the firm <span>(optional)</span></label>
-        <select id="f-atty" name="attorneys"><option value="">Choose one</option><option>1</option><option>2–5</option><option>6–15</option><option>16+</option></select></div>
-      <p class="form__err" id="formErr" role="alert" hidden></p>
-      <button class="btn btn--primary btn--block" type="submit" name="intent" value="call" id="btnCall">Book a demo</button>
-      <p class="form__fine">We use your details to follow up about Boris. Nothing else.</p>
-    </form>
-    <div class="inpanel" id="inPanel" hidden tabindex="-1">
-      <svg class="i i--ok" aria-hidden="true"><use href="#i-circle-check"/></svg>
-      <h3 id="inH">You're in.</h3>
-      <p id="inP">Pick a time for your demo below.</p>
-      <a class="btn btn--primary btn--block" id="openDemo" href="#" target="_blank" rel="noopener">Explore the live demo<svg class="i" aria-hidden="true"><use href="#i-external-link"/></svg></a>
-      <a class="btn btn--ghost btn--block" id="bookCall" href="#" rel="noopener">Want a walkthrough? Book a 20-min call</a>
-      <p class="inpanel__send" id="sendBox" hidden><span>We don't have your details yet. Send them so we can follow up:</span> <a class="btn btn--ghost btn--block" id="sendMail" href="#">Send my details by email</a></p>
-      <button class="linkbtn" type="button" id="notMe">Not you? Start over</button>
-    </div>
-  </div>
-</section>
-
-<!-- 13 · partners (side door; goes to email, not the funnel form) -->
-<section class="sec sec--tint partners-sec" id="partners">
-  <div class="wrap partners">
-    <div>
-      <p class="eyebrow">Partners</p>
-      <h2>Work with law firms? Bring them Boris.</h2>
-      <p class="sub">Two ways in for agencies, consultants and resellers.</p>
-    </div>
-    <div class="partners__grid">
-      <div class="pcard"><h3>Referral</h3><p>Introduce a firm. We run the demo, setup and support. You earn on every month they stay.</p></div>
-      <div class="pcard"><h3>White-label</h3><p>Sell Boris under your brand. We run it behind the scenes at a wholesale price.</p></div>
-    </div>
-    <a class="btn btn--dark" id="partnerMail" href="#">Email us about partnering</a>
+    <button class="boris boris--sm" type="button" aria-label="Boris. Tap to say hi." data-boris><img src="/img/boris/poster.png" width="320" height="320" alt=""><video muted playsinline loop preload="auto" aria-hidden="true" data-idle></video><video muted playsinline preload="auto" aria-hidden="true" data-done></video><span class="sparks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span></button>
+    <h2>Today, your computer and your phone. <span class="nb">Next, a body.</span></h2>
+    <p class="sub">We're building toward a Boris for every entrepreneur and every busy family.<span data-network> When our team teaches one Boris a new job, every Boris can learn it. Skills and playbooks are shared. Your data never is.</span></p>
+    <a class="btn" href="https://api.leadconnectorhq.com/widget/booking/ys5VGNHlqc0LOathxxMi" target="_blank" rel="noopener" data-book>Book a call</a>
+    <p class="fine">The body is a plan, not a product. There's no date and nothing to buy. What you can hire today is Boris on your computer and your phone.</p>
   </div>
 </section>
 
 </main>
-
 <footer class="foot">
   <div class="wrap foot__in">
-    <p class="foot__brand">Boris · by Social Elite</p>
-    <nav aria-label="Footer"><a href="#jobs">Jobs</a><a href="#brain">Firm Brain</a><a href="#calls">Calls</a><a href="#trust">Guardrails</a><a href="#faq">FAQ</a><a href="#partners">Partners</a><a href="#try">Book a demo</a><a id="footMail" href="#try">Contact</a><a href="/terms/">Service Agreement</a><a href="/privacy/">Privacy</a></nav>
-    <p class="foot__fine">© 2026 Social Elite. Boris is not a law firm and does not give legal advice. Screens, calls and chats show fictional firms, people and demo data. Example call voices are AI-generated. Icons by Lucide (ISC License).</p>
+    <p><img src="/img/se-mark.png" width="24" height="24" alt="">Boris is built by Social Elite.</p>
+    <nav aria-label="Footer"><a href="/">Home</a><a href="/#offer">Pricing</a><a href="/terms/">Service Agreement</a><a href="/privacy/">Privacy</a></nav>
+    <p>© 2026 Social Elite Marketing Group, LLC. App recordings use sample requests and made-up names.</p>
   </div>
 </footer>
-
+<div class="q" data-q hidden>
+  <div class="q__card" role="dialog" aria-modal="true" aria-labelledby="q-title">
+    <div class="q__top"><p data-q-step>1 of 3</p><button class="q__x" type="button" data-q-close>Close</button></div>
+    <div class="q__pane" data-q-pane="plan">
+      <h2 id="q-title">Who's Boris for?</h2>
+      <p class="q__sub">Three quick taps so the call is worth your time.</p>
+      <div class="q__opts">
+        <button type="button" data-v="business">My business</button>
+        <button type="button" data-v="personal">Me and my life</button>
+        <button type="button" data-v="both">Both</button>
+        <button type="button" data-v="unsure">Not sure yet</button>
+      </div>
+    </div>
+    <div class="q__pane" data-q-pane="first" hidden>
+      <h2>What would you hand him first?</h2>
+      <p class="q__sub">Pick the one that would help the most.</p>
+      <div class="q__opts">
+        <button type="button" data-v="inbox">Email and calendar</button>
+        <button type="button" data-v="followups">Follow-ups and the CRM</button>
+        <button type="button" data-v="ads">Ads and reports</button>
+        <button type="button" data-v="builds">Building things: pages, decks, docs</button>
+        <button type="button" data-v="home">Home and family</button>
+        <button type="button" data-v="other">Something else</button>
+      </div>
+    </div>
+    <div class="q__pane" data-q-pane="when" hidden>
+      <h2>When do you want him working?</h2>
+      <p class="q__sub">Setup takes about a week from the call.</p>
+      <div class="q__opts">
+        <button type="button" data-v="now">As soon as possible</button>
+        <button type="button" data-v="month">In the next month or so</button>
+        <button type="button" data-v="looking">Just looking for now</button>
+      </div>
+    </div>
+    <div class="q__pane" data-q-pane="done" hidden>
+      <img src="/img/boris/poster.png" width="96" height="96" alt="">
+      <h2>Good. Now pick a time.</h2>
+      <p class="q__sub" data-q-sum>We'll start the call with what you'd hand him first.</p>
+      <a class="btn btn--block" href="https://api.leadconnectorhq.com/widget/booking/ys5VGNHlqc0LOathxxMi" target="_blank" rel="noopener" data-q-go>Pick a time</a>
+      <a class="q__alt" href="/#work" data-q-see hidden>Or watch him work first</a>
+    </div>
+    <a class="q__skip" href="https://api.leadconnectorhq.com/widget/booking/ys5VGNHlqc0LOathxxMi" target="_blank" rel="noopener" data-q-skip>Skip the questions</a>
+  </div>
+</div>
 </body>
 </html>
